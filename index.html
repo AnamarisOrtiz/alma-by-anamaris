@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alma by Anamaris · Pilates & Wellness</title>
+<meta name="description" content="Private mat pilates & wellness coaching in Cape Coral, Florida. Personal, one-on-one instruction tailored to your body and goals.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --sage:#7A9E7E;
+    --sage-light:#EAF0EB;
+    --sage-dark:#4A6B4E;
+    --warm:#F7F3EE;
+    --clay:#C4956A;
+    --clay-light:#F5EDE3;
+    --text:#2C2C2A;
+    --text-muted:#5F5E5A;
+    --serif:'Cormorant Garamond',serif;
+    --sans:'DM Sans',sans-serif;
+  }
+  body{font-family:var(--sans);background:var(--warm);color:var(--text);font-size:15px;line-height:1.7;}
+
+  /* NAV */
+  nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 3rem;background:var(--warm);border-bottom:0.5px solid #B4B2A9;position:sticky;top:0;z-index:100;}
+  .logo-wrap{text-align:center;line-height:1;}
+  .logo-alma{font-family:var(--serif);font-size:1.6rem;font-weight:300;letter-spacing:0.14em;color:var(--text);text-transform:uppercase;line-height:1;}
+  .logo-byline{display:flex;align-items:center;gap:7px;justify-content:center;margin:5px 0 3px;}
+  .logo-dash{width:18px;height:0.5px;background:var(--clay);}
+  .logo-by{font-family:var(--sans);font-size:8px;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-muted);}
+  .logo-anamaris{font-family:var(--serif);font-size:0.8rem;font-style:italic;color:var(--sage-dark);letter-spacing:0.1em;}
+  .logo-sub{font-family:var(--sans);font-size:7px;letter-spacing:0.26em;text-transform:uppercase;color:#A0723A;}
+  .nav-links{display:flex;gap:2rem;align-items:center;}
+  .nav-links a{text-decoration:none;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);transition:color 0.2s;}
+  .nav-links a:hover{color:var(--sage-dark);}
+  .nav-cta{background:var(--sage-dark)!important;color:#fff!important;padding:0.5rem 1.25rem;border-radius:2px;}
+
+  /* HERO */
+  .hero{display:grid;grid-template-columns:1.1fr 0.9fr;min-height:86vh;}
+  .hero-text{display:flex;flex-direction:column;justify-content:center;padding:5rem 3rem 5rem 4rem;}
+  .hero-eyebrow{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#A0723A;margin-bottom:1.5rem;font-weight:500;}
+  .hero-text h1{font-family:var(--serif);font-size:clamp(2.8rem,4.5vw,4.5rem);font-weight:300;line-height:1.1;margin-bottom:1.5rem;color:var(--text);}
+  .hero-text h1 em{font-style:italic;color:var(--sage-dark);}
+  .hero-sub{font-size:14px;color:var(--text-muted);max-width:360px;margin-bottom:2.5rem;line-height:1.9;}
+  .hero-actions{display:flex;gap:1rem;flex-wrap:wrap;}
+  .btn{padding:0.875rem 2rem;border-radius:2px;font-family:var(--sans);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;transition:all 0.2s;border:none;text-decoration:none;display:inline-block;}
+  .btn-primary{background:var(--sage-dark);color:#fff;}
+  .btn-primary:hover{background:var(--sage);}
+  .btn-outline{background:transparent;color:var(--sage-dark);border:1px solid var(--sage-dark);}
+  .btn-outline:hover{background:var(--sage-light);}
+  .hero-right{background:#D4E4D6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;padding:3rem;position:relative;}
+  .hl-a{font-family:var(--serif);font-size:7rem;font-weight:300;color:var(--sage-dark);line-height:1;opacity:0.2;}
+  .hero-tagline-card{background:white;border:0.5px solid #B4B2A9;border-radius:2px;padding:1.25rem 1.75rem;text-align:center;max-width:240px;}
+  .htc-alma{font-family:var(--serif);font-size:1.3rem;font-weight:300;letter-spacing:0.12em;text-transform:uppercase;color:var(--text);}
+  .htc-byline{display:flex;align-items:center;gap:7px;justify-content:center;margin:5px 0 4px;}
+  .htc-dash{width:16px;height:0.5px;background:var(--clay);}
+  .htc-by{font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);font-family:var(--sans);}
+  .htc-anamaris{font-family:var(--serif);font-size:0.9rem;font-style:italic;color:var(--sage-dark);}
+  .htc-sub{font-size:7.5px;letter-spacing:0.24em;text-transform:uppercase;color:#A0723A;font-family:var(--sans);margin-top:4px;}
+  .hero-loc{position:absolute;bottom:1.5rem;right:1.5rem;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage-dark);font-weight:500;}
+
+  /* STATS */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:0.5px solid #B4B2A9;border-bottom:0.5px solid #B4B2A9;background:white;}
+  .stat{padding:1.75rem;text-align:center;border-right:0.5px solid #B4B2A9;}
+  .stat:last-child{border-right:none;}
+  .stat-num{font-family:var(--serif);font-size:2.25rem;font-weight:300;color:var(--sage-dark);}
+  .stat-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);margin-top:2px;}
+
+  /* SECTIONS */
+  section{padding:5rem 4rem;}
+  .sec-tag{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#A0723A;margin-bottom:1rem;font-weight:500;}
+  .sec-title{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.75rem);font-weight:300;line-height:1.2;margin-bottom:1rem;color:var(--text);}
+  .sec-sub{color:var(--text-muted);max-width:480px;margin-bottom:3rem;line-height:1.9;font-size:14px;}
+
+  /* SERVICES */
+  .services{background:white;}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .svc-card{border:0.5px solid #B4B2A9;border-radius:2px;padding:2rem;transition:border-color 0.2s,transform 0.2s;}
+  .svc-card:hover{border-color:var(--sage);transform:translateY(-3px);}
+  .svc-num{font-family:var(--serif);font-size:2rem;font-weight:300;color:var(--clay);opacity:0.6;margin-bottom:1rem;line-height:1;}
+  .svc-title{font-family:var(--serif);font-size:1.2rem;margin-bottom:0.75rem;color:var(--text);}
+  .svc-desc{font-size:13px;color:var(--text-muted);line-height:1.8;margin-bottom:1.25rem;}
+  .svc-tag{font-size:10px;letter-spacing:0.1em;color:var(--sage-dark);text-transform:uppercase;font-weight:500;border-top:0.5px solid #B4B2A9;padding-top:1rem;}
+
+  /* ABOUT */
+  .about{background:var(--warm);display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+  .about-panel{background:#C8DBC9;border-radius:2px;min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3rem;gap:1.25rem;}
+  .ap-quote{font-family:var(--serif);font-size:1.4rem;font-style:italic;color:#2C4A2F;text-align:center;line-height:1.6;}
+  .ap-attr{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#3D5C40;}
+  .ap-divider{width:40px;height:0.5px;background:var(--sage-dark);}
+  .cred{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.875rem;font-size:13px;color:var(--text-muted);}
+  .cred-dot{width:5px;height:5px;border-radius:50%;background:var(--clay);flex-shrink:0;}
+
+  /* CTA BAND */
+  .cta-band{background:#2C2C2A;padding:4rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;}
+  .cta-text h2{font-family:var(--serif);font-size:2rem;font-weight:300;color:#F7F3EE;margin-bottom:0.5rem;}
+  .cta-text p{color:#B4B2A9;font-size:13px;max-width:400px;}
+  .btn-white{background:#F7F3EE;color:#2C2C2A;padding:0.875rem 2.25rem;border-radius:2px;border:none;font-family:var(--sans);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;font-weight:500;white-space:nowrap;text-decoration:none;display:inline-block;}
+  .btn-white:hover{background:white;}
+
+  /* CONTACT */
+  .contact-section{background:white;}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;}
+  .form-full{margin-bottom:1rem;}
+  .fi{background:var(--warm);border:0.5px solid #B4B2A9;border-radius:2px;padding:0.875rem 1rem;color:var(--text);font-family:var(--sans);font-size:13px;width:100%;}
+  .fi:focus{outline:none;border-color:var(--sage);}
+  .contact-info-panel{background:var(--sage-light);border-radius:2px;padding:2.5rem;}
+  .ci-item{margin-bottom:1.5rem;}
+  .ci-label{font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#A0723A;margin-bottom:0.25rem;font-weight:500;}
+  .ci-val{font-size:14px;color:var(--text-muted);line-height:1.7;}
+  .ci-val strong{color:var(--text);font-weight:500;}
+
+  /* FOOTER */
+  footer{background:#2C2C2A;padding:2.5rem 4rem;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid #444441;}
+  .footer-alma{font-family:var(--serif);font-size:1.3rem;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:#F7F3EE;line-height:1;}
+  .footer-byline{display:flex;align-items:center;gap:7px;justify-content:center;margin:5px 0 3px;}
+  .footer-dash{width:18px;height:0.5px;background:var(--clay);}
+  .footer-by{font-family:var(--sans);font-size:8px;letter-spacing:0.22em;text-transform:uppercase;color:#888780;}
+  .footer-anamaris{font-family:var(--serif);font-size:0.8rem;font-style:italic;color:var(--sage);letter-spacing:0.1em;}
+  .footer-sub{font-family:var(--sans);font-size:7px;letter-spacing:0.26em;text-transform:uppercase;color:var(--clay);}
+  .footer-right{font-size:12px;color:#888780;font-family:var(--sans);letter-spacing:0.05em;text-align:right;line-height:2;}
+
+  /* RESPONSIVE */
+  @media(max-width:768px){
+    nav{padding:1rem 1.5rem;}
+    .nav-links{display:none;}
+    .hero{grid-template-columns:1fr;}
+    .hero-right{display:none;}
+    .hero-text{padding:3rem 1.5rem;}
+    section{padding:3rem 1.5rem;}
+    .svc-grid{grid-template-columns:1fr;}
+    .about{grid-template-columns:1fr;gap:2rem;}
+    .cta-band{flex-direction:column;text-align:center;padding:3rem 1.5rem;}
+    .contact-grid{grid-template-columns:1fr;}
+    .form-row{grid-template-columns:1fr;}
+    footer{flex-direction:column;gap:1rem;text-align:center;padding:2rem 1.5rem;}
+    .footer-right{text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo-wrap">
+    <div class="logo-alma">Alma</div>
+    <div class="logo-byline"><div class="logo-dash"></div><div class="logo-by">by</div><div class="logo-dash"></div></div>
+    <div class="logo-anamaris">Anamaris</div>
+    <div class="logo-sub">Pilates &amp; Wellness</div>
+  </div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-cta">Book free intro</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Cape Coral, Florida · Private instruction</div>
+    <h1>Move with<br><em>intention.</em><br>Live with soul.</h1>
+    <p class="hero-sub">Personal mat pilates &amp; wellness coaching. Your body, your pace, your practice.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Book free intro ↗</a>
+      <a href="#services" class="btn btn-outline">Learn more</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hl-a">A</div>
+    <div class="hero-tagline-card">
+      <div class="htc-alma">Alma</div>
+      <div class="htc-byline"><div class="htc-dash"></div><div class="htc-by">by</div><div class="htc-dash"></div></div>
+      <div class="htc-anamaris">Anamaris</div>
+      <div class="htc-sub">Pilates &amp; Wellness</div>
+    </div>
+    <div class="hero-loc">Cape Coral, FL</div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="stat-num">5+</div><div class="stat-label">Years of dedicated training</div></div>
+  <div class="stat"><div class="stat-num">1:1</div><div class="stat-label">Always private &amp; personal</div></div>
+  <div class="stat"><div class="stat-num">You</div><div class="stat-label">At the center of it all</div></div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="sec-tag">What I offer</div>
+  <div class="sec-title">Services built<br>around your life</div>
+  <p class="sec-sub">Every session is personalized. Whether you're brand new to movement or deepening a practice — we start exactly where you are.</p>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <div class="svc-num">01</div>
+      <div class="svc-title">Private mat pilates</div>
+      <p class="svc-desc">One-on-one sessions tailored to your body, goals, and ability. All you need is space and the willingness to show up.</p>
+      <div class="svc-tag">In-home &amp; private studio · Cape Coral</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">02</div>
+      <div class="svc-title">Mobile instruction</div>
+      <p class="svc-desc">I come to you. Perfect for busy schedules, new moms, or anyone who prefers the comfort and privacy of their own home.</p>
+      <div class="svc-tag">I travel to you · Flexible scheduling</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">03</div>
+      <div class="svc-title">Wellness coaching</div>
+      <p class="svc-desc">Beyond the mat — personalized guidance on daily routines, nutritional foundations, and habits designed to last.</p>
+      <div class="svc-tag">Routines · Nutrition · Lifestyle</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-panel">
+    <div class="ap-quote">"Pilates is a conversation between your mind and your body. I'm just here to help you listen."</div>
+    <div class="ap-divider"></div>
+    <div class="ap-attr">Anamaris · Alma by Anamaris</div>
+  </div>
+  <div>
+    <div class="sec-tag">About me</div>
+    <div class="sec-title">A practice built<br>over years</div>
+    <p style="color:var(--text-muted);line-height:1.9;font-size:14px;margin-bottom:2rem;">I've been a committed pilates student for over five years, training privately with an experienced instructor before earning my own certification. What I've learned — about the body, about breath, about the patience real change requires — is what I bring to every session.</p>
+    <div class="cred"><div class="cred-dot"></div>5+ years of private pilates training</div>
+    <div class="cred"><div class="cred-dot"></div>Certified mat pilates instructor</div>
+    <div class="cred"><div class="cred-dot"></div>Mobile sessions across Cape Coral</div>
+    <div class="cred"><div class="cred-dot"></div>Private studio space · 1 client at a time</div>
+    <div class="cred"><div class="cred-dot"></div>Wellness &amp; nutrition coaching</div>
+    <div style="margin-top:2rem;"><a href="#contact" class="btn btn-primary">Get in touch ↗</a></div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="cta-text">
+    <h2>Ready to begin your practice?</h2>
+    <p>Book a free, no-pressure introductory call. We'll talk about your goals and figure out if we're a good fit.</p>
+  </div>
+  <a href="#contact" class="btn-white">Book your free intro ↗</a>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-grid">
+    <div>
+      <div class="sec-tag">Get in touch</div>
+      <div class="sec-title">Let's connect</div>
+      <p class="sec-sub">Fill out the form and I'll get back to you within 24 hours.</p>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <input class="fi" type="text" name="name" placeholder="Your name" required>
+          <input class="fi" type="email" name="email" placeholder="Email address" required>
+        </div>
+        <div class="form-row">
+          <input class="fi" type="tel" name="phone" placeholder="Phone number">
+          <select class="fi" name="interest">
+            <option value="">I'm interested in...</option>
+            <option>Private mat pilates</option>
+            <option>Mobile instruction (you come to me)</option>
+            <option>Wellness coaching</option>
+            <option>All of the above</option>
+          </select>
+        </div>
+        <div class="form-full">
+          <textarea class="fi" name="message" rows="4" placeholder="Tell me a little about your goals or any injuries I should know about..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message ↗</button>
+      </form>
+    </div>
+    <div class="contact-info-panel">
+      <div class="sec-tag" style="margin-bottom:1.5rem;">Details</div>
+      <div class="ci-item">
+        <div class="ci-label">Location</div>
+        <div class="ci-val"><strong>Cape Coral, Florida</strong><br>In-home visits &amp; private studio</div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-label">Instagram</div>
+        <div class="ci-val"><strong><a href="https://instagram.com/almabyanamaris" style="color:var(--sage-dark);text-decoration:none;">@almabyanamaris</a></strong></div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-label">First session</div>
+        <div class="ci-val"><strong>Free intro call</strong><br>No commitment required</div>
+      </div>
+      <div class="ci-item" style="margin-bottom:0;">
+        <div class="ci-label">Services</div>
+        <div class="ci-val">Mat pilates · Wellness coaching<br>Nutrition guidance · Mobile visits</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo-wrap">
+    <div class="footer-alma">Alma</div>
+    <div class="footer-byline"><div class="footer-dash"></div><div class="footer-by">by</div><div class="footer-dash"></div></div>
+    <div class="footer-anamaris">Anamaris</div>
+    <div class="footer-sub">Pilates &amp; Wellness</div>
+  </div>
+  <div class="footer-right">
+    Cape Coral, Florida<br>
+    <a href="https://instagram.com/almabyanamaris" style="color:#888780;text-decoration:none;">@almabyanamaris</a><br>
+    © 2026 Alma by Anamaris
+  </div>
+</footer>
+
+</body>
+</html>
